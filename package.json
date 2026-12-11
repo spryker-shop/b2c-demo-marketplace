@@ -55,6 +55,13 @@
     },
     "overrides": {
         "lodash-es": "~4.18.1",
-        "zod": "~4.6.6"
+        "zod": "~4.6.6",
+        "test-exclude": {
+            ".": "^8.0.0",
+            "minimatch": "^11.0.10"
+        },
+        "glob": "^14.0.6",
+        "http-proxy-middleware": "^4.2.2",
+        "terser": "^5.51.4"
     }
 }
