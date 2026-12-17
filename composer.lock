@@ -38222,16 +38222,16 @@
         },
         {
             "name": "spryker/merchant-product-offer-gui",
-            "version": "2.1.1",
+            "version": "2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spryker/merchant-product-offer-gui.git",
-                "reference": "ee09ca1a997c8bdafed4c7e6da5ec91d6040759f"
+                "reference": "70675c2069579aa413bdc14ecd8975022252bdef"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spryker/merchant-product-offer-gui/zipball/ee09ca1a997c8bdafed4c7e6da5ec91d6040759f",
-                "reference": "ee09ca1a997c8bdafed4c7e6da5ec91d6040759f",
+                "url": "https://api.github.com/repos/spryker/merchant-product-offer-gui/zipball/70675c2069579aa413bdc14ecd8975022252bdef",
+                "reference": "70675c2069579aa413bdc14ecd8975022252bdef",
                 "shasum": ""
             },
             "require": {
@@ -38246,7 +38246,12 @@
                 "spryker/symfony": "^3.0.0"
             },
             "require-dev": {
-                "spryker/code-sniffer": "*"
+                "spryker/code-sniffer": "*",
+                "spryker/container": "*",
+                "spryker/product": "*",
+                "spryker/propel": "*",
+                "spryker/store": "*",
+                "spryker/testify": "*"
             },
             "type": "library",
             "extra": {
@@ -38265,10 +38270,10 @@
             ],
             "description": "MerchantProductOfferGui module",
             "support": {
-                "source": "https://github.com/spryker/merchant-product-offer-gui/tree/2.1.1"
+                "source": "https://github.com/spryker/merchant-product-offer-gui/tree/2.1.2"
             },
-            "time": "2026-09-29T16:09:01+00:00",
-            "published-time": "2026-09-30T11:34:03+00:00"
+            "time": "2026-12-16T13:19:19+00:00",
+            "published-time": "2026-12-16T13:24:42+00:00"
         },
         {
             "name": "spryker/merchant-product-offer-search",
